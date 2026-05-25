@@ -50,7 +50,7 @@ This project was created to practice:
 
 Download or clone the project files into your computer.
 
-git clone ttps://github.com/GIYASAHMED/TASK_9.git
+git clone https://github.com/GIYASAHMED/TASK_10.git
 
 OR
 
